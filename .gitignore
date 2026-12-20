@@ -1,0 +1,33 @@
+# Local environment, models and generated media
+.venv/
+models/
+examples/
+*.app/
+*.safetensors
+*.gguf
+*.wav
+*.pcm
+*.raw
+*.aiff
+*.m4a
+*.mp3
+
+# Credentials and run data
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.log
+*.db
+*.sqlite*
+credentials.json
+secrets.*
+
+# Tool caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.build/
